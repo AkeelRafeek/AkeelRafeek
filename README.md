@@ -1,5 +1,5 @@
 #  About Me:
-2nd-year Networking & Cyber Security student with certified hardware skills and practical routing and switching expertise. Backed by disciplined banking operations experience at HSBC. Seeking an L1 Network Operations & Support role. 
+2nd-year Networking & Cyber Security student with certified hardware skills and practical routing and switching expertise. Backed by disciplined banking operations experience at HSBC. Seeking an L1 Network Operations & Support role.
 
 
 ## 🌐 Socials:
@@ -11,9 +11,6 @@
 ![](https://github-readme-stats.shion.dev/api?username=AkeelRafeek&theme=blue_navy&hide_border=true&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=AkeelRafeek&theme=blue_navy&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AkeelRafeek&theme=blue_navy&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AkeelRafeek&theme=transparent&no-frame=true&no-bg=true&margin-w=4)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=AkeelRafeek&limit=5&theme=merko&combine_all_yearly_contributions=true)
