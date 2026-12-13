@@ -1,5 +1,5 @@
 # 💫 About Me:
-2nd-year Networking & Cyber Security student with certified hardware skills and practical routing and switching expertise. Backed by disciplined banking operations experience at HSBC. Seeking an L1 Network Operations & Support role.
+2nd-year Networking & Cyber Security student with certified hardware skills and practical routing and switching expertise. Backed by disciplined banking operations experience at HSBC. Seeking an L1 Network Operations & Support role. 
 
 
 ## 🌐 Socials:
