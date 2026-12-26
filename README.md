@@ -1,9 +1,5 @@
 #  About Me:
-I’m a networking and <br>
-cybersecurity student who <br>
-loves learning by building <br>
-and troubleshooting virtual <br>
-labs.
+I’m a networking and cybersecurity student who loves learning by building and troubleshooting virtual labs.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/AkeelRafeek) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akeelrafeek.careers@gmail.com) 
