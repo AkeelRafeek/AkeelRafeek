@@ -1,6 +1,9 @@
 #  About Me:
-2nd-year Networking &    <br>Cyber Security student with <br>certified hardware skills and <br>practical routing and <br>switching expertise. Backed <br>by disciplined banking <br>operations experience at <br>HSBC. Seeking an L1 Network <br>Operations & Support role.
-
+I’m a networking and <br>
+cybersecurity student who <br>
+loves learning by building <br>
+and troubleshooting virtual <br>
+labs.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/AkeelRafeek) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akeelrafeek.careers@gmail.com) 
